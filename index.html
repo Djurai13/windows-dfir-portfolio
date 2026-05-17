@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Windows Persistence DFIR Analysis</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Optional Mermaid support -->
+  <script type="module">
+    import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs";
+    mermaid.initialize({ startOnLoad: true });
+  </script>
+</head>
+
+<body>
+
+<header>
+  <h1>🛡️ Windows Persistence & DFIR Analysis</h1>
+  <p class="subtitle">Sysinternals Autoruns | MITRE ATT&CK | SOC Investigation Simulation</p>
+
+  <div class="badges">
+    <img src="https://img.shields.io/badge/DFIR-Endpoint%20Forensics-blue">
+    <img src="https://img.shields.io/badge/SOC-Incident%20Analysis-orange">
+    <img src="https://img.shields.io/badge/MITRE-ATT%26CK-red">
+    <img src="https://img.shields.io/badge/Windows-Persistence-lightgrey">
+    <img src="https://img.shields.io/badge/Status-No%20Malware%20Detected-brightgreen">
+  </div>
+</header>
+
+<section>
+  <h2>📌 Project Overview</h2>
+  <p>
+    This project simulates a Security Operations Center (SOC) investigation of a Windows endpoint using a Sysinternals Autoruns snapshot.
+    The focus is on persistence mechanisms, attack surface evaluation, and MITRE ATT&CK mapping.
+  </p>
+</section>
+
+<section>
+  <h2>🧠 Key Findings</h2>
+  <ul>
+    <li>No active malware persistence detected</li>
+    <li>Legacy codec and multimedia frameworks present</li>
+    <li>Orphaned startup entries identified</li>
+    <li>Moderate persistence complexity</li>
+    <li>Moderate attack surface exposure</li>
+  </ul>
+</section>
+
+<section>
+  <h2>⚙️ Persistence Architecture</h2>
+
+  <div class="mermaid">
+flowchart TD
+A[Boot / Logon] --> B[Registry Run Keys]
+A --> C[Startup Folder]
+A --> D[Services]
+A --> E[Scheduled Tasks]
+D --> F[Kernel Drivers]
+B --> G[Explorer Extensions]
+G --> H[User Session Execution]
+  </div>
+</section>
+
+<section>
+  <h2>🧪 MITRE ATT&CK Mapping</h2>
+
+  <table>
+    <tr><th>Technique</th><th>Name</th><th>Status</th></tr>
+    <tr><td>T1547</td><td>Boot/Logon Autostart</td><td>Observed</td></tr>
+    <tr><td>T1053</td><td>Scheduled Tasks</td><td>Observed</td></tr>
+    <tr><td>T1543</td><td>Services</td><td>Observed</td></tr>
+    <tr><td>T1112</td><td>Registry Modification</td><td>Observed</td></tr>
+    <tr><td>T1574</td><td>Execution Flow Hijack</td><td>Observed</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>📊 Risk Overview</h2>
+
+  <div class="risk-box">
+    <p><strong>Malware Confidence:</strong> Low</p>
+    <p><strong>Persistence Complexity:</strong> Medium</p>
+    <p><strong>Attack Surface:</strong> Medium</p>
+    <p><strong>System Hygiene:</strong> Needs Improvement</p>
+  </div>
+</section>
+
+<section>
+  <h2>🧰 Tools Used</h2>
+  <ul>
+    <li>Sysinternals Autoruns</li>
+    <li>Process Explorer</li>
+    <li>Procmon</li>
+    <li>Sigcheck</li>
+    <li>MITRE ATT&CK Framework</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🧠 DFIR Insight</h2>
+  <p>
+    The system is not compromised but shows persistence complexity due to legacy software and third-party integrations.
+    This increases attack surface and reduces forensic clarity in enterprise environments.
+  </p>
+</section>
+
+<footer>
+  <p>DFIR / SOC Analyst Portfolio Project</p>
+</footer>
+
+</body>
+</html>

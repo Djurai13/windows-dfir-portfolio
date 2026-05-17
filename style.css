@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f19;
+  color: #e6e6e6;
+  line-height: 1.6;
+}
+
+header {
+  background: #111827;
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.subtitle {
+  color: #9ca3af;
+}
+
+.badges img {
+  margin: 5px;
+}
+
+section {
+  padding: 30px 15%;
+  border-bottom: 1px solid #1f2937;
+}
+
+h2 {
+  color: #60a5fa;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table, th, td {
+  border: 1px solid #374151;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #111827;
+}
+
+.risk-box {
+  background: #111827;
+  padding: 20px;
+  border-left: 4px solid #60a5fa;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;
+}
